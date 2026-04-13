@@ -1,0 +1,6 @@
+@StudyHelper.API_HostAddress = http://localhost:5245
+
+GET {{StudyHelper.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

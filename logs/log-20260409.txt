@@ -1,0 +1,28 @@
+2026-04-09 12:44:30.332 +05:30 [INF] Start installing Hangfire SQL objects...
+2026-04-09 12:44:33.749 +05:30 [INF] Hangfire SQL objects installed.
+2026-04-09 12:44:36.091 +05:30 [INF] Starting Hangfire Server using job storage: 'SQL Server: LAPTOP-1CHET8BI\SQLEXPRESS@StudyHelperDB'
+2026-04-09 12:44:36.095 +05:30 [INF] Using the following options for SQL Server job storage: Queue poll interval: 00:00:00.
+2026-04-09 12:44:36.098 +05:30 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2026-04-09 12:44:36.233 +05:30 [INF] Server laptop-1chet8bi:18724:fed54b12 successfully announced in 80.909 ms
+2026-04-09 12:44:36.245 +05:30 [INF] Server laptop-1chet8bi:18724:fed54b12 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, SqlServerHeartbeatProcess, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2026-04-09 12:44:36.349 +05:30 [INF] 1 servers were removed due to timeout
+2026-04-09 12:44:36.611 +05:30 [INF] Server laptop-1chet8bi:18724:fed54b12 all the dispatchers started
+2026-04-09 13:02:36.673 +05:30 [INF] Start installing Hangfire SQL objects...
+2026-04-09 13:02:38.701 +05:30 [INF] Hangfire SQL objects installed.
+2026-04-09 13:02:39.111 +05:30 [WRN] The WebRootPath was not found: D:\coding\Projets\TriLearn AI\Backand\StudyHelper.API\StudyHelper.API\wwwroot. Static files may be unavailable.
+2026-04-09 13:02:39.548 +05:30 [WRN] The WebRootPath was not found: D:\coding\Projets\TriLearn AI\Backand\StudyHelper.API\StudyHelper.API\wwwroot. Static files may be unavailable.
+2026-04-09 13:02:40.062 +05:30 [INF] Starting Hangfire Server using job storage: 'SQL Server: LAPTOP-1CHET8BI\SQLEXPRESS@StudyHelperDB'
+2026-04-09 13:02:40.066 +05:30 [INF] Using the following options for SQL Server job storage: Queue poll interval: 00:00:00.
+2026-04-09 13:02:40.068 +05:30 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2026-04-09 13:02:40.175 +05:30 [INF] Server laptop-1chet8bi:15580:396bbc82 successfully announced in 64.1004 ms
+2026-04-09 13:02:40.186 +05:30 [INF] Server laptop-1chet8bi:15580:396bbc82 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, SqlServerHeartbeatProcess, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2026-04-09 13:02:40.272 +05:30 [INF] 1 servers were removed due to timeout
+2026-04-09 13:02:40.569 +05:30 [INF] Server laptop-1chet8bi:15580:396bbc82 all the dispatchers started

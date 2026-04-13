@@ -1,0 +1,69 @@
+2026-04-13 11:24:20.836 +05:30 [INF] Start installing Hangfire SQL objects...
+2026-04-13 11:24:27.498 +05:30 [INF] Hangfire SQL objects installed.
+2026-04-13 11:24:27.827 +05:30 [WRN] The WebRootPath was not found: D:\coding\Projets\TriLearn AI\Backand\StudyHelper.API\StudyHelper.API\wwwroot. Static files may be unavailable.
+2026-04-13 11:24:28.134 +05:30 [WRN] The WebRootPath was not found: D:\coding\Projets\TriLearn AI\Backand\StudyHelper.API\StudyHelper.API\wwwroot. Static files may be unavailable.
+2026-04-13 11:24:28.355 +05:30 [INF] Starting Hangfire Server using job storage: 'SQL Server: LAPTOP-1CHET8BI\SQLEXPRESS@StudyHelperDB'
+2026-04-13 11:24:28.356 +05:30 [INF] Using the following options for SQL Server job storage: Queue poll interval: 00:00:00.
+2026-04-13 11:24:28.357 +05:30 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2026-04-13 11:24:28.440 +05:30 [INF] Server laptop-1chet8bi:16176:9cc5795b successfully announced in 12.6296 ms
+2026-04-13 11:24:28.448 +05:30 [INF] Server laptop-1chet8bi:16176:9cc5795b is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, SqlServerHeartbeatProcess, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2026-04-13 11:24:28.473 +05:30 [INF] 1 servers were removed due to timeout
+2026-04-13 11:24:28.635 +05:30 [INF] Server laptop-1chet8bi:16176:9cc5795b all the dispatchers started
+2026-04-13 11:55:38.232 +05:30 [INF] Start installing Hangfire SQL objects...
+2026-04-13 11:55:39.017 +05:30 [INF] Hangfire SQL objects installed.
+2026-04-13 11:55:39.202 +05:30 [WRN] The WebRootPath was not found: D:\coding\Projets\TriLearn AI\Backand\StudyHelper.API\StudyHelper.API\wwwroot. Static files may be unavailable.
+2026-04-13 11:55:39.467 +05:30 [WRN] The WebRootPath was not found: D:\coding\Projets\TriLearn AI\Backand\StudyHelper.API\StudyHelper.API\wwwroot. Static files may be unavailable.
+2026-04-13 11:55:39.680 +05:30 [INF] Starting Hangfire Server using job storage: 'SQL Server: LAPTOP-1CHET8BI\SQLEXPRESS@StudyHelperDB'
+2026-04-13 11:55:39.681 +05:30 [INF] Using the following options for SQL Server job storage: Queue poll interval: 00:00:00.
+2026-04-13 11:55:39.683 +05:30 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2026-04-13 11:55:39.719 +05:30 [INF] Server laptop-1chet8bi:19112:461eac79 successfully announced in 17.6328 ms
+2026-04-13 11:55:39.726 +05:30 [INF] Server laptop-1chet8bi:19112:461eac79 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, SqlServerHeartbeatProcess, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2026-04-13 11:55:39.754 +05:30 [INF] 1 servers were removed due to timeout
+2026-04-13 11:55:39.849 +05:30 [INF] Server laptop-1chet8bi:19112:461eac79 all the dispatchers started
+2026-04-13 11:58:09.885 +05:30 [INF] Start installing Hangfire SQL objects...
+2026-04-13 11:58:10.756 +05:30 [INF] Hangfire SQL objects installed.
+2026-04-13 11:58:10.992 +05:30 [WRN] The WebRootPath was not found: D:\coding\Projets\TriLearn AI\Backand\StudyHelper.API\StudyHelper.API\wwwroot. Static files may be unavailable.
+2026-04-13 11:58:11.069 +05:30 [WRN] The WebRootPath was not found: D:\coding\Projets\TriLearn AI\Backand\StudyHelper.API\StudyHelper.API\wwwroot. Static files may be unavailable.
+2026-04-13 11:58:11.352 +05:30 [INF] Starting Hangfire Server using job storage: 'SQL Server: LAPTOP-1CHET8BI\SQLEXPRESS@StudyHelperDB'
+2026-04-13 11:58:11.354 +05:30 [INF] Using the following options for SQL Server job storage: Queue poll interval: 00:00:00.
+2026-04-13 11:58:11.355 +05:30 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2026-04-13 11:58:11.512 +05:30 [INF] Server laptop-1chet8bi:17364:e39b9803 successfully announced in 134.2143 ms
+2026-04-13 11:58:11.516 +05:30 [INF] Server laptop-1chet8bi:17364:e39b9803 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, SqlServerHeartbeatProcess, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2026-04-13 11:58:11.683 +05:30 [INF] Server laptop-1chet8bi:17364:e39b9803 all the dispatchers started
+2026-04-13 12:46:07.243 +05:30 [INF] Start installing Hangfire SQL objects...
+2026-04-13 12:46:07.982 +05:30 [INF] Hangfire SQL objects installed.
+2026-04-13 12:46:08.213 +05:30 [WRN] The WebRootPath was not found: D:\coding\Projets\TriLearn AI\Backand\StudyHelper.API\StudyHelper.API\wwwroot. Static files may be unavailable.
+2026-04-13 12:46:08.303 +05:30 [WRN] The WebRootPath was not found: D:\coding\Projets\TriLearn AI\Backand\StudyHelper.API\StudyHelper.API\wwwroot. Static files may be unavailable.
+2026-04-13 12:46:08.694 +05:30 [INF] Starting Hangfire Server using job storage: 'SQL Server: LAPTOP-1CHET8BI\SQLEXPRESS@StudyHelperDB'
+2026-04-13 12:46:08.695 +05:30 [INF] Using the following options for SQL Server job storage: Queue poll interval: 00:00:00.
+2026-04-13 12:46:08.696 +05:30 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2026-04-13 12:46:08.933 +05:30 [INF] Server laptop-1chet8bi:5992:b2713b9f successfully announced in 213.7684 ms
+2026-04-13 12:46:08.942 +05:30 [INF] Server laptop-1chet8bi:5992:b2713b9f is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, SqlServerHeartbeatProcess, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2026-04-13 12:46:08.993 +05:30 [INF] 2 servers were removed due to timeout
+2026-04-13 12:46:09.138 +05:30 [INF] Server laptop-1chet8bi:5992:b2713b9f all the dispatchers started
+2026-04-13 12:47:54.516 +05:30 [INF] Starting question generation for material 9
+2026-04-13 12:47:59.419 +05:30 [INF] Added 9 questions for material 9
+2026-04-13 12:48:40.358 +05:30 [INF] Starting question generation for material 9
+2026-04-13 12:48:45.161 +05:30 [INF] Added 6 questions for material 9
+2026-04-13 12:48:57.588 +05:30 [INF] Starting question generation for material 10
+2026-04-13 12:49:02.915 +05:30 [INF] Added 6 questions for material 10
+2026-04-13 12:49:03.827 +05:30 [INF] Starting question generation for material 10
+2026-04-13 12:49:09.288 +05:30 [INF] Added 6 questions for material 10
+2026-04-13 12:50:20.946 +05:30 [INF] Starting question generation for material 10
+2026-04-13 12:50:24.653 +05:30 [INF] Added 4 questions for material 10

@@ -1,0 +1,42 @@
+2026-04-08 18:33:50.112 +05:30 [INF] Start installing Hangfire SQL objects...
+2026-04-08 18:33:53.562 +05:30 [INF] Hangfire SQL objects installed.
+2026-04-08 18:33:56.830 +05:30 [INF] Starting Hangfire Server using job storage: 'SQL Server: LAPTOP-1CHET8BI\SQLEXPRESS@StudyHelperDB'
+2026-04-08 18:33:56.835 +05:30 [INF] Using the following options for SQL Server job storage: Queue poll interval: 00:00:00.
+2026-04-08 18:33:56.841 +05:30 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2026-04-08 18:33:56.980 +05:30 [INF] Server laptop-1chet8bi:6736:c7fb954d successfully announced in 64.0897 ms
+2026-04-08 18:33:57.010 +05:30 [INF] Server laptop-1chet8bi:6736:c7fb954d is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, SqlServerHeartbeatProcess, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2026-04-08 18:33:57.416 +05:30 [INF] Server laptop-1chet8bi:6736:c7fb954d all the dispatchers started
+2026-04-08 18:36:16.507 +05:30 [INF] Start installing Hangfire SQL objects...
+2026-04-08 18:36:18.399 +05:30 [INF] Hangfire SQL objects installed.
+2026-04-08 18:36:20.534 +05:30 [INF] Starting Hangfire Server using job storage: 'SQL Server: LAPTOP-1CHET8BI\SQLEXPRESS@StudyHelperDB'
+2026-04-08 18:36:20.540 +05:30 [INF] Using the following options for SQL Server job storage: Queue poll interval: 00:00:00.
+2026-04-08 18:36:20.544 +05:30 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2026-04-08 18:36:20.668 +05:30 [INF] Server laptop-1chet8bi:18332:1ea281cf successfully announced in 67.3843 ms
+2026-04-08 18:36:20.684 +05:30 [INF] Server laptop-1chet8bi:18332:1ea281cf is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, SqlServerHeartbeatProcess, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2026-04-08 18:36:21.035 +05:30 [INF] Server laptop-1chet8bi:18332:1ea281cf all the dispatchers started
+2026-04-08 18:41:20.759 +05:30 [INF] 1 servers were removed due to timeout
+2026-04-08 19:43:37.683 +05:30 [INF] Start installing Hangfire SQL objects...
+2026-04-08 19:43:39.629 +05:30 [INF] Hangfire SQL objects installed.
+2026-04-08 19:43:40.825 +05:30 [INF] Starting Hangfire Server using job storage: 'SQL Server: LAPTOP-1CHET8BI\SQLEXPRESS@StudyHelperDB'
+2026-04-08 19:43:40.828 +05:30 [INF] Using the following options for SQL Server job storage: Queue poll interval: 00:00:00.
+2026-04-08 19:43:40.830 +05:30 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2026-04-08 19:43:40.930 +05:30 [INF] Server laptop-1chet8bi:11004:da78f37c successfully announced in 64.9023 ms
+2026-04-08 19:43:40.955 +05:30 [INF] Server laptop-1chet8bi:11004:da78f37c is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, SqlServerHeartbeatProcess, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2026-04-08 19:43:40.999 +05:30 [INF] 1 servers were removed due to timeout
+2026-04-08 19:43:41.182 +05:30 [INF] Server laptop-1chet8bi:11004:da78f37c all the dispatchers started
+2026-04-08 19:53:40.628 +05:30 [INF] Starting question generation for material 2
+2026-04-08 19:53:43.365 +05:30 [INF] Added 2 questions for material 2
+2026-04-08 19:55:24.625 +05:30 [INF] Starting question generation for material 1
+2026-04-08 19:55:30.835 +05:30 [INF] Added 8 questions for material 1
